@@ -1,0 +1,27 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Notebook/editor state
+.ipynb_checkpoints/
+.vscode/
+Mini Project Report/
+
+# Local secrets and machine-specific settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Uploaded image created by local runs
+**/temp.jpg
+Farmers-Agriculture-web-interface-using-HTML-CSS-JAVASCRIPT-main/Images/temp
+**/~$*
+**/~WRL*
+*.tmp
+
+# Large training dataset (download separately; not required to use the saved model)
+Crop-Disease-Classifier-using-Machine-Learning--main/archive/
