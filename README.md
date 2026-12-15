@@ -1,6 +1,6 @@
-# Agriculture Machine Learning Project
+# Agriculture Decision Support System (Agri Scenes)
 
-This repository brings together four Streamlit machine-learning demos and a static Farmers agriculture website.
+Agriculture Decision Support System (Agri Scenes) brings together four Streamlit machine-learning demos and a Farmers agriculture website.
 
 ## Demos
 
@@ -44,7 +44,7 @@ Then visit `http://localhost:8000/home.html`.
 
 ## Live demos
 
-- [Farmers Agriculture Website](https://shreyasullas.github.io/mini_project/home.html)
+- [Farmers Agriculture Website](https://shreyasullas.github.io/Agriculture_Decision_System_-Agri-Scenes-_project/home.html)
 - [Plant Disease Classifier](https://miniproject-wqzccippseugpsqlrjnneh.streamlit.app/)
 - [Crop Price Prediction](https://miniproject-nxhjbgrcu2etxmmhvprx7z.streamlit.app/)
 - [Crop Recommendation](https://miniproject-dmkftnrgy2u3edke8nsv5e.streamlit.app/)
@@ -52,4 +52,4 @@ Then visit `http://localhost:8000/home.html`.
 
 The four model demos are deployed from this repository on Streamlit Community Cloud. The Farmers website is published from its project folder to GitHub Pages by the repository workflow.
 
-For a resume, link to the [GitHub repository](https://github.com/Shreyasullas/mini_project) and choose a live demo above. The Plant Disease Classifier is a good single demo link for this project. Do not use `localhost` URLs on a resume; they only work on your computer.
+For a resume, link to the [Agriculture Decision Support System (Agri Scenes) repository](https://github.com/Shreyasullas/Agriculture_Decision_System_-Agri-Scenes-_project) or one of the live demos above. Do not use `localhost` URLs on a resume; they only work on your computer.
