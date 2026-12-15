@@ -42,8 +42,13 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000/home.html`.
 
-## Deploy
+## Live demos
 
-The Streamlit demos need a Python app host. On Streamlit Community Cloud, create one app for each `app.py`, selecting this repository, the `main` branch, and that app's file path. The adjacent `requirements.txt` files declare the app dependencies. The static Farmers interface can be published separately with GitHub Pages.
+- [Plant Disease Classifier](https://miniproject-wqzccippseugpsqlrjnneh.streamlit.app/)
+- [Crop Price Prediction](https://miniproject-nxhjbgrcu2etxmmhvprx7z.streamlit.app/)
+- [Crop Recommendation](https://miniproject-dmkftnrgy2u3edke8nsv5e.streamlit.app/)
+- [Crop Yield Prediction](https://miniproject-m9tworbswi38ww5impctwm.streamlit.app/)
 
-After deployment, add the public demo URLs here and use the main demo link plus this repository link on your resume. Do not put local `localhost` URLs on a resume; they only work on your own computer.
+Each Streamlit demo is deployed from this repository on Streamlit Community Cloud. The static Farmers interface is available in the project folder and can be published separately with GitHub Pages.
+
+For a resume, link to the [GitHub repository](https://github.com/Shreyasullas/mini_project) and choose a live demo above. The Plant Disease Classifier is a good single demo link for this project. Do not use `localhost` URLs on a resume; they only work on your computer.
