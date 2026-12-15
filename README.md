@@ -44,11 +44,11 @@ Then visit `http://localhost:8000/home.html`.
 
 ## Live demos
 
+- [Farmers Agriculture Website](https://shreyasullas.github.io/mini_project/home.html)
 - [Plant Disease Classifier](https://miniproject-wqzccippseugpsqlrjnneh.streamlit.app/)
 - [Crop Price Prediction](https://miniproject-nxhjbgrcu2etxmmhvprx7z.streamlit.app/)
 - [Crop Recommendation](https://miniproject-dmkftnrgy2u3edke8nsv5e.streamlit.app/)
 - [Crop Yield Prediction](https://miniproject-m9tworbswi38ww5impctwm.streamlit.app/)
-- [Farmers Agriculture Website](https://shreyasullas.github.io/mini_project/home.html)
 
 The four model demos are deployed from this repository on Streamlit Community Cloud. The Farmers website is published from its project folder to GitHub Pages by the repository workflow.
 
