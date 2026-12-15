@@ -48,7 +48,8 @@ Then visit `http://localhost:8000/home.html`.
 - [Crop Price Prediction](https://miniproject-nxhjbgrcu2etxmmhvprx7z.streamlit.app/)
 - [Crop Recommendation](https://miniproject-dmkftnrgy2u3edke8nsv5e.streamlit.app/)
 - [Crop Yield Prediction](https://miniproject-m9tworbswi38ww5impctwm.streamlit.app/)
+- [Farmers Agriculture Website](https://shreyasullas.github.io/mini_project/home.html)
 
-Each Streamlit demo is deployed from this repository on Streamlit Community Cloud. The static Farmers interface is available in the project folder and can be published separately with GitHub Pages.
+The four model demos are deployed from this repository on Streamlit Community Cloud. The Farmers website is published from its project folder to GitHub Pages by the repository workflow.
 
 For a resume, link to the [GitHub repository](https://github.com/Shreyasullas/mini_project) and choose a live demo above. The Plant Disease Classifier is a good single demo link for this project. Do not use `localhost` URLs on a resume; they only work on your computer.
